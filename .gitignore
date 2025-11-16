@@ -1,0 +1,4 @@
+# ignore archives and backups
+*.tar.gz
+*.tgz
+archive/

@@ -1,0 +1,9 @@
+T001,5000,Credit
+T003,1500,Credit
+T005,1200,Credit
+T006,3000,Credit
+T008,1100,Credit
+T009,4500,Credit
+T011,750,Credit
+T013,2200,Credit
+T014,1300,Credit
